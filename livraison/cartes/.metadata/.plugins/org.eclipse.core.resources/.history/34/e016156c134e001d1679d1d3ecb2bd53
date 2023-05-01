@@ -1,0 +1,15 @@
+package model.cartes;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Carte c1=new Carte("as","pique");
+		System.out.println(c1.toString());
+
+		Paquet p=new Paquet();
+		for(int =0;i<=32;i++)
+		{
+			p.add(new Carte("as","pique"));
+		}
+		System.out.println(p.getList().size());
+	}
+}

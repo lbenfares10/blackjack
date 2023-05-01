@@ -1,0 +1,30 @@
+package model;
+
+public class Carte {
+	
+	private String valeur;
+	private String pique;
+	public Carte(String valeur, String pique) {
+		this.valeur = valeur;
+		this.pique = pique;
+	}
+	public String getValeur() {
+		return valeur;
+	}
+	public void setValeur(String valeur) {
+		this.valeur = valeur;
+	}
+	public String getPique() {
+		return pique;
+	}
+	public void setPique(String pique) {
+		this.pique = pique;
+	}
+	@Override
+	public String toString() {
+		return "Carte avec la valeur :" + valeur + " et avec le pique :" + pique + ".";
+	}
+	
+	
+	
+}

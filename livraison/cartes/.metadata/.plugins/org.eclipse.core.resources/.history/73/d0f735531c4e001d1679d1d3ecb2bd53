@@ -1,0 +1,62 @@
+package model.cartes;
+
+import java.util.*;
+public class Paquet implements AbstractListenableModel{
+
+		protected ArrayList<Carte> allCarte;
+		
+		public Paquet()
+		{
+			this.allCarte = new ArrayList<>();
+		}
+		public ArrayList<Carte> getList()
+		{
+			return this.allCarte;
+		}
+		public void addLast(Carte c)
+		{
+			this.allCarte.add(c);
+		}
+		public void addFirst(Carte c)
+		{
+			if(this.allCarte.isEmpty())
+				this.addLast(c);
+			else
+				this.allCarte.add(0,c);
+		}
+		public Carte dropLast()
+		{
+			if(this.allCarte.isEmpty())
+				return null;
+			return this.allCarte.remove(this.allCarte.size()-1);
+		}
+		public Carte dropFirst()
+		{
+			if(this.allCarte.isEmpty())
+				return null;
+			return this.allCarte.remove(0);
+		}
+		public Carte tirerAlea() {
+			if(this.allCarte.isEmpty()) 
+				return null;
+		
+			int i = (int) (Math.random() * (this.allCarte.size()));
+			return this.allCarte.remove(i);
+		}
+		public boolean melanger()
+		{
+			if(this.allCarte.isEmpty())
+				return false;
+			Collections.shuffle(this.allCarte);
+			return true;
+		}
+		public boolean couper()
+		{
+			if(this.allCarte.isEmpty()) 
+				return false;
+			ArrayList<Carte> tmp= new ArrayList<>();
+
+			return true;
+		}
+
+}

@@ -1,0 +1,28 @@
+package model.cartes;
+
+import java.util.*;
+
+public class MainClass {
+	public static void main(String[] args) {
+		Carte c1=new Carte("as","pique");
+		Carte c2=new Carte("a","pue");
+		Carte c3=new Carte("b","ue");
+		Carte c4=new Carte("a","p");
+
+		//System.out.println(c1.toString());
+		ArrayList<Carte> l=new ArrayList<>();
+		Paquet p=new Paquet();
+		// for(int i=0;i<=32;i++)
+		// {
+		// 	p.addFirst(new Carte("as","pique"));
+		// }
+		// l=p.getList();
+		// System.out.println(p.getList().size());
+		// for(int i=0;i<=32;i++)
+		// {
+		// 	System.out.println(l.get(i).toString()+"l index "+i);
+		// }
+		
+
+	}
+}

@@ -1,0 +1,5 @@
+package observer;
+import java.util.*;
+public class AbstractListenableModel implements ListenableModel{
+	private List<ModelListener> listeners;
+}

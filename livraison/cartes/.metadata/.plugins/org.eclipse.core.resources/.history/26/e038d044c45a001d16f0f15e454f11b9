@@ -1,0 +1,22 @@
+package model.cartes;
+
+public class Factory
+{
+	 public static void jeu32(){
+	     for(String color : Paquet.couleur){
+	         for(String form : Paquet.forme32){
+	             Carte c = new Cartes(form,color);
+	             Paquet.list.add(c);
+	         }
+	     }
+	}
+	 
+	 public static void jeu52(){
+	     for(String color : Paquet.couleur){
+	         for(String form : Paquet.forme52){
+	             Carte c = new Cartes(form,color);
+	             Paquet.list.add(c);
+	                      }
+	     }
+	 }
+}

@@ -1,0 +1,46 @@
+
+ /* To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package View;
+
+import java.util.Observer;
+import javax.swing.JPanel;
+import modele.*;
+
+/**
+ *
+ * La classe de l'observateur 
+ */
+abstract class VuePaquet extends JPanel implements Observer{
+    
+        private int wCarte,hCarte,nbrCarte;
+    
+        public Paquet paquet;
+        
+        public VuePaquet(int wCarte, int hCarte,Paquet paquet){
+            
+            this.wCarte = wCarte;
+            this.hCarte= hCarte;
+            this.paquet = paquet;
+            this.nbrCarte = paquet.getNbCartes();
+            
+        }
+         
+       public void dessiner(){
+           setNbrCarte();
+           revalidate();
+           repaint();
+       }
+       
+       public void setNbrCarte(){
+           this.nbrCarte = this.paquet.getNbCartes();
+       }
+       
+       public int getNbrCarte(){
+           return this.nbrCarte;
+       }
+    
+    
+}
